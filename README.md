@@ -24,10 +24,10 @@ A compact drone with a ducted, ring-shaped body. The structure is printed in PA6
     <td align="center"><sub>Underside and ducted fan</sub></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="drone-ground-station-ui.png" alt="Ground station UI"></td>
+    <td colspan="2"><img src="drone-ground-station-ui.png" alt="Ground station UI (demo data)"></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><sub>Ground station UI</sub></td>
+    <td colspan="2" align="center"><sub>Ground station UI (demo data)</sub></td>
   </tr>
 </table>
 
