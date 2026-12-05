@@ -18,13 +18,11 @@ Next: cycloidal actuators and arms, MuJoCo simulation and imitation learning (Le
 
 <table>
   <tr>
-    <td width="33%"><img src="temako-head.jpg" alt="Concept render of the Temako head and bust"></td>
-    <td width="33%"><img src="temako-fusion-parts.png" alt="Work-in-progress Fusion 360 model of the Temako head and bust, split into printable parts"></td>
-    <td width="33%"><img src="temako-fusion-inside.png" alt="Work-in-progress Fusion 360 model with the shell opened to show the internal mounts"></td>
+    <td width="50%"><img src="temako-head.jpg" alt="Concept render of the Temako head and bust"></td>
+    <td width="50%"><img src="temako-fusion-inside.png" alt="Work-in-progress Fusion 360 model with the shell opened to show the internal mounts"></td>
   </tr>
   <tr>
     <td align="center"><sub>Concept render of the head and bust</sub></td>
-    <td align="center"><sub>Fusion 360: split into printable parts</sub></td>
     <td align="center"><sub>Fusion 360: internal mounts (work in progress)</sub></td>
   </tr>
 </table>
